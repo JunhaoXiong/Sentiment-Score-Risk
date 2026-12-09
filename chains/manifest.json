@@ -40,8 +40,8 @@
     "sha256": "7d382429f7e3e4a36fe96a76e9e7fb108112cdf527e20b66e18a7ab1d85a6b80"
   },
   "spy_chain_2026-12-08.csv.gz": {
-    "quote_ok_share": 0.005791505791505791,
-    "rows": 3108,
-    "sha256": "99d3e8c511bdbce531952988405ffee550ba6294a3764dddaf6df45c035b285b"
+    "quote_ok_share": 0.9596521739130435,
+    "rows": 2875,
+    "sha256": "8cf6f2e141b91ffc1008cd43d19aeed68aaf6cea391c1b791c3f387bfafe22e2"
   }
 }
