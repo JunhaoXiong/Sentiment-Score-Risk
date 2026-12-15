@@ -58,5 +58,10 @@
     "quote_ok_share": 0.9393748026523524,
     "rows": 3167,
     "sha256": "e8fb94a59f83ac4092ba1f11e94228a62b113fb5d88c8306d6e43f9a654d59b9"
+  },
+  "spy_chain_2026-12-15.csv.gz": {
+    "quote_ok_share": 0.9177679882525698,
+    "rows": 2724,
+    "sha256": "cbf63c5e8226c90a9c7b8ac9854f4700797232c2db60ef5c3868158f38e85446"
   }
 }
